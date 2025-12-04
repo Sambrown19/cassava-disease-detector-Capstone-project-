@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# TensorFlow / Model files
+*.h5
+*.keras
+best_model.h5
+cassava_final_model.h5
+model_weights.h5
+
+# TensorFlow Datasets cache
+tensorflow_datasets/
+~/tensorflow_datasets/
+
+# Training outputs
+logs/
+*.png
+training_summary.txt
+
+# Data folders (too large for GitHub)
+data/
+train_images/
+*.csv
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle
+.kaggle/
+kaggle.json
